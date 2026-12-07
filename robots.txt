@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://antechcell.com.br/sitemap.xml
